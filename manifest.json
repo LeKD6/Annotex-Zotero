@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "Annotex for Zotero (Open Source RC)",
-  "version": "0.4.0rc8",
+  "version": "0.4.0rc9",
   "description": "Local reading notes and source-linked writing packets, with optional user-configured AI.",
   "author": "Kolbe A. Dumas",
   "icons": { "48": "icons/annotex.svg", "96": "icons/annotex.svg" },

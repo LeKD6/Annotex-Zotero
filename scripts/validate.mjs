@@ -5,7 +5,7 @@ const root = new URL('../', import.meta.url);
 const manifest = JSON.parse(await readFile(new URL('manifest.json', root)));
 assert.equal(manifest.applications.zotero.id, 'annotex-open@annotex.app');
 assert.equal(manifest.applications.zotero.strict_min_version, '10.0');
-assert.equal(manifest.version, '0.4.0rc8');
+assert.equal(manifest.version, '0.4.0rc9');
 assert.ok(!manifest.update_url);
 assert.equal(manifest.applications.zotero.update_url, 'https://raw.githubusercontent.com/LeKD6/Annotex-Zotero/main/updates.json');
 for (const file of ['LICENSE', 'THIRD_PARTY_NOTICES.md', 'README.md', 'bootstrap.js', 'prefs.js', 'content/provider.js', 'content/annotex.js', 'content/research.js', 'icons/annotex.svg', 'locale/en-US/annotex-open.ftl']) await readFile(new URL(file, root));

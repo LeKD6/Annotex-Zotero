@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0rc9
+
+Restore Intuition in the PDF selection popup and saved-highlight menu. It starts with a mental model, worked example, or useful comparison, then connects it back to the selected text. Define and Explain are unchanged.
+
 ## 0.4.0rc8
 
 First public beta. Zotero checks a GitHub-hosted manifest for updates to this standalone plugin. The reading and AI workflows are unchanged from RC7.

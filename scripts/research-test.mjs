@@ -111,7 +111,7 @@ assert.ok(explanation);
 assert.ok(research.hasTag(explanation, research.AI_TAG));
 assert.match(explanation.getNote(), /page=5&amp;annotation=HUMAN001/);
 assert.equal(explanation.getNote().replace(/<[^>]+>/g,''), 'Annotex ExplanationAn explanation.');
-for (const [label,heading] of [['Define','Annotex Definition'],['Explain','Annotex Explanation']]) {
+for (const [label,heading] of [['Define','Annotex Definition'],['Explain','Annotex Explanation'],['Intuition','Annotex Intuition']]) {
   const result = { content:'A short answer.', model:'test-model' };
   const fallback = await plugin.saveSelectionResult(attachment, {}, result, label);
   assert.equal(fallback.getNote(), '<h1>'+heading+'</h1><p>A short answer.</p>');

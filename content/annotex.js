@@ -1,6 +1,6 @@
 /* global Zotero, AnnotexResearch, AnnotexProvider */
 var AnnotexZotero = {
-  MODES: [{ id: "define", label: "Define" }, { id: "explain", label: "Explain" } ],
+  MODES: [{ id: "define", label: "Define" }, { id: "explain", label: "Explain" }, { id: "intuition", label: "Intuition" }],
 
   async init({ id, version, rootURI }) {
     Object.assign(this, { id, version, rootURI });
@@ -50,7 +50,7 @@ var AnnotexZotero = {
       ${button("summary", "Summarize highlights and notes with AI")}
       <html:details><html:summary>AI settings</html:summary>
         <html:div style="display:grid;gap:8px;margin-top:8px;">
-          <html:div>With AI enabled, clicking Define or Explain sends the selected text and document title to your chosen provider. Summarizing sends the title, saved passages and notes, and their references. Your provider may charge for requests. Annotex does not send the PDF.</html:div>
+          <html:div>With AI enabled, clicking Define, Explain, or Intuition sends the selected text and document title to your chosen provider. Summarizing sends the title, saved passages and notes, and their references. Your provider may charge for requests. Annotex does not send the PDF.</html:div>
           <html:label><html:input type="checkbox" data-annotex-enabled="true" /> Enable AI and send requests when I click</html:label>
           <html:label>Provider<html:select data-annotex-endpoint="true">${Object.entries(AnnotexProvider.clouds).map(([url, name]) => `<html:option value="${url}">${name}</html:option>`).join("")}</html:select></html:label>
           <html:label>Model ID from your provider<html:input type="text" data-annotex-model="true" style="width:100%;" /></html:label>
@@ -162,6 +162,7 @@ var AnnotexZotero = {
     finally { this.explanationBusy = false; }
   },
   passageHeading(label) {
+    if (label === "Intuition") return "Annotex Intuition";
     return label === "Define" ? "Annotex Definition" : "Annotex Explanation";
   },
   getAnnotationSortIndex(selection) {

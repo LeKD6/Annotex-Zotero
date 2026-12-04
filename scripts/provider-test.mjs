@@ -24,6 +24,12 @@ const baseURL = 'https://api.openai.com/v1', claude = 'https://api.anthropic.com
     assert.match(prompt, /illustration, not as evidence/);
     assert.ok(prompt.endsWith(passage.selection));
   }
+  const intuition = p.explanationPrompt({ ...passage, mode: 'intuition' });
+  assert.match(intuition, /mental model.*worked example/);
+  assert.match(intuition, /what changes when one relevant condition changes/);
+  assert.match(intuition, /illustration, not as evidence/);
+  assert.match(intuition, /Do not turn a reported association into a causal explanation/);
+  assert.ok(intuition.endsWith(passage.selection));
   p.setPref('cloudAIEnabled', true);
   p.setPref('cloudProviderURL', baseURL);
   p.setPref('providerModel', 'fixture-model');

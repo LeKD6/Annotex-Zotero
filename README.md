@@ -6,11 +6,11 @@ This is a public beta, tested on macOS with Zotero 10.0.9. Other platforms and Z
 
 ## Install and start
 
-1. Use the supplied `annotex-open-0.4.0rc8.xpi`. You do not need Node.js, a model, or an account to install it. Developers building from the source archive can instead run `npm run build` with Node.js 18+ and macOS zip.
-2. In Zotero, open Tools → Plugins, then the gear menu → Install Plugin From File. Choose `dist/annotex-open-0.4.0rc8.xpi`. Restart Zotero if requested. Subsequent updates are served from GitHub.
+1. Use the supplied `annotex-open-0.4.0rc9.xpi`. You do not need Node.js, a model, or an account to install it. Developers building from the source archive can instead run `npm run build` with Node.js 18+ and macOS zip.
+2. In Zotero, open Tools → Plugins, then the gear menu → Install Plugin From File. Choose `annotex-open-0.4.0rc9.xpi`. Restart Zotero if requested. Subsequent updates are served from GitHub.
 3. Select a paper and click **Open reading note**. The first click creates an editable Zotero note with links to the highlights and comments you had saved at the time. Opening it again preserves your writing. Existing notes from earlier versions stay in your library.
 4. Choose **Export notes and bibliography…** to save the paper’s reading notes, current highlights and references. To export several papers, select them in the library and use **Tools → Annotex: Export notes and bibliography…**.
-5. For help with a passage, select text in the PDF and choose **Define** or **Explain**. For a summary of saved material, choose **Summarize highlights and notes with AI**. Results are saved separately from your reading note.
+5. For help with a passage, select text in the PDF and choose **Define**, **Explain**, or **Intuition**. Intuition starts with a concrete example or comparison to show how the idea works. For a summary of saved material, choose **Summarize highlights and notes with AI**. Results are saved separately from your reading note.
 
 The template separates the author's argument, evidence/method, your interpretation, connections/limits and possible writing uses. It covers saved excerpts and notes, not an automatic full-paper reading. Printed page labels and physical PDF page indexes are distinct. Passage links use the actual annotation key. Local Zotero links require the same items to exist in the opening library; exporting a packet does not distribute the PDF or make these links portable to strangers.
 
